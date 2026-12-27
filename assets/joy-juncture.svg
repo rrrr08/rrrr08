@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="158" viewBox="0 0 412 158" role="img" aria-label="Joy Juncture. A board game store with playable games, events, points and leaderboards. Next.js · Firebase · Redis.">
+<rect x=".5" y=".5" width="411" height="157" rx="12" fill="#0b1220" stroke="#24324a"/>
+<g font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"><text x="22" y="38" fill="#fcd34d" font-size="19" font-weight="700">Joy Juncture</text>
+<text x="390" y="37" text-anchor="end" fill="#93a4bd" font-size="13">E-commerce</text>
+<text x="22" y="70" fill="#e6edf6" font-size="15.5">A board game store with playable games,</text><text x="22" y="92" fill="#e6edf6" font-size="15.5">events, points and leaderboards.</text>
+<text x="22" y="134" fill="#93a4bd" font-size="13" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace">Next.js · Firebase · Redis</text></g>
+</svg>
