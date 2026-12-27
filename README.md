@@ -2,6 +2,8 @@
 
 Hi, I'm Rudraksh. I build web apps with AI doing real work inside them: answering questions from a family's voice archive, reading off-road terrain, finding the shelter pets likely to wait longest. Several started at hackathons.
 
+Based in Vadodara and Surat, India. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/rudraksh-fanse/).
+
 ## Projects
 
 <p>
