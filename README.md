@@ -19,6 +19,16 @@ Based in Vadodara and Surat, India. The best way to reach me is [LinkedIn](https
 
 Heirloom and Genesis are team projects. On Genesis I worked on the editor: rewriting, context awareness, and saving and restoring checkpoints.
 
+## Hackathons
+
+3x hackathon winner:
+
+- **Winner, GWOC (Google Winter of Code)**, for Joy Juncture
+- **Winner, Genesis Generative AI Competition**, blog and content creation track
+- **Winner, Uncharted 2026**, for Heirloom
+
+Also 1st Runner-Up at the Enfinity Hackathon, for Enfinity Vision.
+
 ## Open source
 
 [Fixed the language switcher on Django's docs search](https://github.com/django/djangoproject.com/pull/2272). It showed up on results pages with no languages to pick. Merged in October 2025.
